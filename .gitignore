@@ -1,0 +1,63 @@
+# Build artifacts
+###################
+# Ignore all build output folders
+[Bb]in/
+[Oo]bj/
+
+# Ignore test results, packages, and temp files
+*.pdb
+*.suo
+*.user
+*.useros
+*.vspscc
+*.vssscc
+_ReSharper.*/
+[Tt]humbs.db
+*.bak
+*.cache
+*.ncb
+*.err
+*.scc
+*.ipdb
+*.opensdf
+*.sdf
+*.tlog
+
+# NuGet packages and caches
+###########################
+# Ignore NuGet packages and project-local package folders
+*.nupkg
+.nuget/
+# The 'packages' folder may contain NuGet packages
+[Pp]ackages/
+# Ignore the global packages folder which should not be committed
+# Typically found in the user profile, but good practice to include
+# %USERPROFILE%\.nuget\packages
+
+# IDE files (Visual Studio, VS Code, Rider)
+############################################
+.vs/
+*.vstemplate
+*.userprefs
+# VS Code
+.vscode/
+
+# Entity Framework Core Migration Artifacts
+##########################################
+# Typically, migrations and snapshots should be tracked,
+# but the local database file should NOT.
+
+# Local Database Files (Crucial for your assignment)
+################################
+# Ignore local SQLite database files and other common local DB formats
+# This specifically targets the StudentDiary.db file you uploaded
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# Logs and temporary files
+##########################
+log/
+temp/
